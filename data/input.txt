@@ -1,0 +1,9 @@
+Artificial intelligence is changing the way people learn, work, and solve problems.
+
+Machine learning models study patterns in data and use those patterns to make predictions.
+
+Large language models are trained to predict the next word or character in a sequence.
+
+A transformer uses attention to understand relationships between words.
+
+This mini language model is a small portfolio project built with Python and PyTorch.
